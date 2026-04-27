@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SceneCut AI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">S</div>
+          <div>
+            <p class="eyebrow">AI video editor</p>
+            <h1>SceneCut</h1>
+          </div>
+        </div>
+
+        <nav class="nav screen-nav">
+          <button class="nav-item active" data-screen-target="intro">Intro</button>
+          <button class="nav-item" data-screen-target="upload">Upload</button>
+          <button class="nav-item" data-screen-target="workspace">Workspace</button>
+          <button class="nav-item" data-screen-target="export">Export</button>
+        </nav>
+
+        <section class="sidebar-panel">
+          <p class="sidebar-title">Voice markers</p>
+          <div class="chips">
+            <span>start scene</span>
+            <span>end scene</span>
+            <span>retake</span>
+            <span>highlight this</span>
+            <span>use this take</span>
+            <span>b-roll here</span>
+          </div>
+        </section>
+
+        <section class="sidebar-panel">
+          <p class="sidebar-title">Prototype goals</p>
+          <ul class="mini-list">
+            <li>Explain the product in one minute</li>
+            <li>Show upload to auto-edit flow</li>
+            <li>Preview the AI timeline review experience</li>
+            <li>Let friends imagine exporting a finished cut</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Validation prototype</p>
+            <h2>Multi-screen product walkthrough</h2>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-btn" data-screen-target="intro">Start tour</button>
+            <button class="primary-btn" data-screen-target="export">See export</button>
+          </div>
+        </header>
+
+        <div class="screen-tabs">
+          <button class="screen-tab active" data-screen-target="intro">Intro</button>
+          <button class="screen-tab" data-screen-target="upload">Upload</button>
+          <button class="screen-tab" data-screen-target="workspace">Edit</button>
+          <button class="screen-tab" data-screen-target="export">Export</button>
+        </div>
+
+        <section class="screen active" data-screen="intro">
+          <div class="intro-hero">
+            <div class="intro-copy">
+              <p class="section-label">Screen 1</p>
+              <h3>Edit while recording, not after</h3>
+              <p class="lead">
+                SceneCut listens to spoken edit markers inside your raw footage,
+                detects scenes and retakes, builds a first cut automatically, and
+                still gives you a real timeline to review before export.
+              </p>
+              <div class="cta-row">
+                <button class="primary-btn" data-screen-target="upload">Try the upload flow</button>
+                <button class="ghost-btn" data-screen-target="workspace">Jump to timeline</button>
+              </div>
+              <div class="stats-grid">
+                <div>
+                  <strong>6</strong>
+                  <span>voice commands understood</span>
+                </div>
+                <div>
+                  <strong>14</strong>
+                  <span>AI edits suggested automatically</span>
+                </div>
+                <div>
+                  <strong>1m 36s</strong>
+                  <span>draft cut ready for review</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="intro-stage">
+              <div class="stage-header">
+                <div>
+                  <p class="section-label">Live recording</p>
+                  <h3>Spoken commands become editing actions</h3>
+                </div>
+                <div class="live-pill">
+                  <span class="dot"></span>
+                  Recording
+                </div>
+              </div>
+
+              <div class="stage-frame">
+                <div class="video-gradient"></div>
+                <div class="video-overlay">
+                  <div class="speaker-tag">Founder update / camera A</div>
+                  <div class="transcript-box">
+                    <p class="transcript-label">Live transcript</p>
+                    <p class="transcript-line muted">"We launched the new beta this morning..."</p>
+                    <p class="transcript-line marker">"Start scene 3. Highlight this."</p>
+                    <p class="transcript-line">"This feature cuts editing time by eighty percent."</p>
+                    <p class="transcript-line marker">"End scene 3. Retake."</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="command-strip">
+                <button class="command-chip active" data-command="scene 3">scene 3</button>
+                <button class="command-chip" data-command="cut">cut</button>
+                <button class="command-chip" data-command="retake">retake</button>
+                <button class="command-chip" data-command="highlight">highlight this</button>
+                <button class="command-chip" data-command="broll">b-roll here</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-band">
+            <article class="feature-block">
+              <p class="section-label">Auto detect</p>
+              <h4>Voice markers inside the footage</h4>
+              <p>Detects structured commands and natural spoken intent while the creator records.</p>
+            </article>
+            <article class="feature-block">
+              <p class="section-label">Auto build</p>
+              <h4>First-cut timeline in minutes</h4>
+              <p>Splits scenes, removes retakes, trims dead air, and prepares a draft without manual editing.</p>
+            </article>
+            <article class="feature-block">
+              <p class="section-label">Auto enhance</p>
+              <h4>Effects matched to content</h4>
+              <p>Captions, transitions, punch-ins, and cleanup are suggested based on pacing and scene type.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="upload">
+          <div class="screen-header">
+            <div>
+              <p class="section-label">Screen 2</p>
+              <h3>Upload and configure</h3>
+            </div>
+            <button class="ghost-btn" data-screen-target="workspace">Skip to AI draft</button>
+          </div>
+
+          <div class="upload-grid">
+            <div class="upload-dropzone">
+              <div class="upload-icon">+</div>
+              <h4>Drop raw footage here</h4>
+              <p>Import a recording with voice markers already spoken during filming.</p>
+              <div class="upload-meta">
+                <span>MP4, MOV, WAV sync</span>
+                <span>Up to 4K talking-head or demo footage</span>
+              </div>
+            </div>
+
+            <div class="setup-panel">
+              <div class="panel-section">
+                <p class="section-label">Marker detection</p>
+                <div class="option-list">
+                  <button class="select-row active">Structured commands</button>
+                  <button class="select-row">Natural speech intent</button>
+                  <button class="select-row">Remove command audio automatically</button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <p class="section-label">Output style</p>
+                <div class="style-pills">
+                  <button class="style-pill active">Creator</button>
+                  <button class="style-pill">Podcast clips</button>
+                  <button class="style-pill">Product demo</button>
+                  <button class="style-pill">Cinematic</button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <p class="section-label">What happens next</p>
+                <div class="process-list">
+                  <div><strong>1</strong><span>Transcribe and timestamp markers</span></div>
+                  <div><strong>2</strong><span>Split scenes and remove failed takes</span></div>
+                  <div><strong>3</strong><span>Generate rough cut and effect suggestions</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="workspace">
+          <div class="screen-header">
+            <div>
+              <p class="section-label">Screen 3</p>
+              <h3>Review the AI draft in a timeline</h3>
+            </div>
+            <button class="primary-btn" data-screen-target="export">Continue to export</button>
+          </div>
+
+          <section class="hero-grid">
+            <div class="recording-stage">
+              <div class="stage-header">
+                <div>
+                  <p class="section-label">AI draft</p>
+                  <h3>The system has already organized your best takes</h3>
+                </div>
+                <div class="status-pill">Draft v1 ready</div>
+              </div>
+
+              <div class="timeline-summary">
+                <div class="summary-card">
+                  <strong>4 scenes</strong>
+                  <span>Auto-built from spoken markers</span>
+                </div>
+                <div class="summary-card">
+                  <strong>6 markers</strong>
+                  <span>Detected and cleaned from audio</span>
+                </div>
+                <div class="summary-card">
+                  <strong>3 suggestions</strong>
+                  <span>Ready for one-click approval</span>
+                </div>
+              </div>
+
+              <div class="command-strip">
+                <button class="command-chip active" data-command="scene 3">scene 3</button>
+                <button class="command-chip" data-command="cut">cut</button>
+                <button class="command-chip" data-command="retake">retake</button>
+                <button class="command-chip" data-command="highlight">highlight this</button>
+                <button class="command-chip" data-command="broll">b-roll here</button>
+              </div>
+            </div>
+
+            <div class="insights-panel">
+              <div class="panel-section">
+                <p class="section-label">AI decisions</p>
+                <div class="decision-list">
+                  <article class="decision active" data-scene="3">
+                    <div>
+                      <h4>Scene 3 locked</h4>
+                      <p>Confidence 96% · Hook detected · Good eye contact</p>
+                    </div>
+                    <span>00:42 - 01:16</span>
+                  </article>
+                  <article class="decision">
+                    <div>
+                      <h4>Retake removed</h4>
+                      <p>Command phrase isolated and cut from final audio</p>
+                    </div>
+                    <span>12 sec</span>
+                  </article>
+                  <article class="decision">
+                    <div>
+                      <h4>Zoom suggestion</h4>
+                      <p>Apply punch-in during high-energy phrase</p>
+                    </div>
+                    <span>Auto</span>
+                  </article>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <p class="section-label">Applied automatically</p>
+                <div class="applied-grid">
+                  <div>
+                    <strong>Captions</strong>
+                    <span>Dynamic social style</span>
+                  </div>
+                  <div>
+                    <strong>Transitions</strong>
+                    <span>Cut / dissolve by pacing</span>
+                  </div>
+                  <div>
+                    <strong>Color</strong>
+                    <span>Warm contrast boost</span>
+                  </div>
+                  <div>
+                    <strong>Audio</strong>
+                    <span>Command cleanup + leveling</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="workspace-grid">
+            <div class="scene-panel">
+              <div class="section-head">
+                <div>
+                  <p class="section-label">Scene builder</p>
+                  <h3>Auto-organized from spoken markers</h3>
+                </div>
+                <button class="ghost-btn small">Review all</button>
+              </div>
+
+              <div class="scene-list">
+                <button class="scene-card active" data-scene-card="1">
+                  <span class="scene-index">01</span>
+                  <div>
+                    <strong>Intro hook</strong>
+                    <p>Strong opener · Caption emphasis</p>
+                  </div>
+                  <span class="scene-time">0:00</span>
+                </button>
+                <button class="scene-card" data-scene-card="2">
+                  <span class="scene-index">02</span>
+                  <div>
+                    <strong>Problem statement</strong>
+                    <p>One filler pause trimmed</p>
+                  </div>
+                  <span class="scene-time">0:18</span>
+                </button>
+                <button class="scene-card" data-scene-card="3">
+                  <span class="scene-index">03</span>
+                  <div>
+                    <strong>Product reveal</strong>
+                    <p>Highlight marker detected</p>
+                  </div>
+                  <span class="scene-time">0:42</span>
+                </button>
+                <button class="scene-card" data-scene-card="4">
+                  <span class="scene-index">04</span>
+                  <div>
+                    <strong>Call to action</strong>
+                    <p>Music lift recommended</p>
+                  </div>
+                  <span class="scene-time">1:20</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="timeline-panel">
+              <div class="section-head">
+                <div>
+                  <p class="section-label">Timeline editor</p>
+                  <h3>Review the AI draft before export</h3>
+                </div>
+                <div class="timeline-tools">
+                  <button class="tool-btn">Trim</button>
+                  <button class="tool-btn">Captions</button>
+                  <button class="tool-btn">B-roll</button>
+                  <button class="tool-btn">Audio</button>
+                </div>
+              </div>
+
+              <div class="timeline">
+                <div class="timeline-ruler">
+                  <span>0:00</span>
+                  <span>0:20</span>
+                  <span>0:40</span>
+                  <span>1:00</span>
+                  <span>1:20</span>
+                </div>
+                <div class="track">
+                  <p class="track-label">Scenes</p>
+                  <div class="clips">
+                    <div class="clip violet" style="--span: 18%">Intro</div>
+                    <div class="clip blue" style="--span: 22%">Problem</div>
+                    <div class="clip green active" style="--span: 30%">Reveal</div>
+                    <div class="clip amber" style="--span: 20%">CTA</div>
+                  </div>
+                </div>
+                <div class="track">
+                  <p class="track-label">Effects</p>
+                  <div class="clips effects">
+                    <div class="effect-tag">Auto captions</div>
+                    <div class="effect-tag">Punch-in</div>
+                    <div class="effect-tag">B-roll suggestion</div>
+                    <div class="effect-tag">Music rise</div>
+                  </div>
+                </div>
+                <div class="track">
+                  <p class="track-label">Audio</p>
+                  <div class="waveform">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section class="screen" data-screen="export">
+          <div class="screen-header">
+            <div>
+              <p class="section-label">Screen 4</p>
+              <h3>Package and export the finished cut</h3>
+            </div>
+            <button class="ghost-btn" data-screen-target="workspace">Back to edit</button>
+          </div>
+
+          <div class="export-layout">
+            <div class="export-preview">
+              <div class="export-frame">
+                <div class="export-frame-inner">
+                  <div class="export-badge">Draft ready</div>
+                  <h4>SceneCut Creator Cut</h4>
+                  <p>1m 36s · cleaned markers · captions on · music leveled</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="export-settings">
+              <div class="panel-section">
+                <p class="section-label">Format presets</p>
+                <div class="export-options">
+                  <button class="export-chip active">YouTube 16:9</button>
+                  <button class="export-chip">Reels 9:16</button>
+                  <button class="export-chip">LinkedIn teaser</button>
+                  <button class="export-chip">Podcast short</button>
+                </div>
+              </div>
+
+              <div class="panel-section">
+                <p class="section-label">Included automatically</p>
+                <div class="applied-grid">
+                  <div>
+                    <strong>Marker cleanup</strong>
+                    <span>6 command phrases removed</span>
+                  </div>
+                  <div>
+                    <strong>Captions</strong>
+                    <span>Dynamic social preset</span>
+                  </div>
+                  <div>
+                    <strong>Transitions</strong>
+                    <span>Smart cuts and dissolves</span>
+                  </div>
+                  <div>
+                    <strong>Mix</strong>
+                    <span>Dialogue leveling and bed ducking</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="export-panel compact">
+                <div>
+                  <p class="section-label">Export summary</p>
+                  <h3>Ready for review and publishing</h3>
+                </div>
+                <div class="export-meta">
+                  <div><span>Duration</span><strong>1m 36s</strong></div>
+                  <div><span>Commands removed</span><strong>6 markers</strong></div>
+                  <div><span>AI edits applied</span><strong>14</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
